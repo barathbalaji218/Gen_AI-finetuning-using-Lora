@@ -1,0 +1,14 @@
+[
+    {
+        "instruction": "Write a thank you note.",
+        "response": "Thank you very much for your support!"
+    },
+    {
+        "instruction": "Explain AI in one sentence.",
+        "response": "AI is the science of making machines think like humans."
+    },
+    {
+        "instruction": "Write a message to a friend inviting to a party.",
+        "response": "Hey! We are having a party tonight. Please come!"
+    }
+]
